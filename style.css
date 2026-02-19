@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+}
+
+.cv {
+    width: 820px;
+    background: #ffffff;
+    margin: 30px auto;
+    padding: 35px 45px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #0a3d62;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #555;
+    margin-top: 4px;
+}
+
+.contact {
+    font-size: 13px;
+    margin-top: 8px;
+    color: #444;
+}
+
+.contact a {
+    color: #0a3d62;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* SECTIONS */
+section {
+    margin-bottom: 22px;
+}
+
+h2 {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #0a3d62;
+}
+
+.section-line {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, #0a3d62, #74b9ff);
+    margin: 6px 0 12px;
+}
+
+/* CONTENT */
+p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 6px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.right {
+    color: #555;
+    white-space: nowrap;
+}
+
+/* SKILLS */
+.skills {
+    list-style: none;
+}
+
+.skills li {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+/* PROJECTS */
+.project {
+    margin-bottom: 12px;
+}
+
+.project strong {
+    font-size: 14.5px;
+    color: #222;
+}
+
+.project p {
+    margin: 4px 0;
+}
+
+.tech {
+    font-size: 12.5px;
+    color: #0a3d62;
+    font-weight: 600;
+}
+
+/* PRINT FRIENDLY */
+@media print {
+    body {
+        background: white;
+    }
+
+    .cv {
+        box-shadow: none;
+        margin: 0;
+        padding: 25px;
+    }
+}
